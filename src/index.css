@@ -1,0 +1,458 @@
+/* :root {
+  --bg-main: #f5f3ff;        /* soft lavender fog 
+  --bg-card: #ffffff;
+  --bg-soft: #efeaff;        /* muted lavender 
+  --bg-hover: #e6ddff;
+  --text-main: #1f1f29;     /* near-black, very readable
+  --text-muted: #3f3f55;   /* dark grey-violet 
+  --border-soft: #e3dcff;
+  --shadow-soft: rgba(90, 70, 160, 0.12);
+} */
+
+
+
+/* * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+   font-family: "Inter", system-ui, sans-serif;
+ background: linear-gradient(
+    180deg,
+    var(--bg-main),
+    #f2f2f2
+  );
+  color: var(--text-main);
+}
+
+.app-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 380px;
+  height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #ffffff,
+    #faf9ff
+  );
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  box-shadow: 0 12px 32px var(--shadow-soft);
+  overflow: hidden;
+}
+
+
+.screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 28px;
+  background: transparent;
+  text-shadow: 0 0.3px 0 rgba(0, 0, 0, 0.05);
+}
+
+.screen h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.45rem;
+  font-weight: 500;    
+  letter-spacing: 0.2px;
+  margin-bottom: 14px;
+  color: var(--text-main);
+}
+
+
+
+.screen p {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.bottom-nav {
+  height: 56px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(6px);
+  border-top: 1px solid var(--border-soft);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.bottom-nav span {
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.bottom-nav span:hover {
+  background: var(--bg-hover);
+}
+
+
+.breathing-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at top,
+    #ede4ff,
+    #d8cfff
+  );
+  animation: breathe 7s ease-in-out infinite;
+} 
+
+@keyframes breathe {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.4);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+}
+
+.screen h1 {
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+.bottom-nav span {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.bottom-nav span:hover {
+  color: #333;
+}
+
+.app {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.screen h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.subtle-note {
+  margin-top: 14px;
+  font-size: 0.75rem;
+  color: #9a96b3;
+}
+
+.nav-active {
+  background: var(--bg-soft);
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #1e1b2e;
+    --bg-card: #2a2640;
+    --bg-soft: #3a345a;
+    --bg-hover: #4a4370;
+
+    --text-main: #e8e6f5;
+    --text-muted: #b8b5d6;
+
+    --border-soft: #4a4370;
+    --shadow-soft: rgba(0, 0, 0, 0.4);
+  }
+
+  body {
+    background: linear-gradient(180deg, #1b182a, #141221);
+  }
+} */
+/* -------------------------------
+   1. CSS RESET & BASE
+-------------------------------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(180deg, #f5f3ff, #f1f1f6);
+  color: #1f1f29; /* strong readable base */
+}
+
+/* -------------------------------
+   2. APP WRAPPER (PHONE FEEL)
+-------------------------------- */
+.app-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 380px;
+  height: 100vh;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(90, 70, 160, 0.18);
+  overflow: hidden;
+  animation: fadeIn 0.35s ease;
+}
+
+/* -------------------------------
+   3. SCREEN LAYOUT
+-------------------------------- */
+.screen {
+  flex: 1;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* -------------------------------
+   4. TYPOGRAPHY (READABLE)
+-------------------------------- */
+.screen h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #1f1f29;
+  margin-bottom: 14px;
+}
+
+.screen p {
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #3f3f55; /* darker muted text */
+  margin-top: 6px;
+}
+
+.subtle-note {
+  margin-top: 14px;
+  font-size: 0.85rem;
+  color: #6b6885;
+}
+
+/* -------------------------------
+   5. INPUTS & BUTTONS
+-------------------------------- */
+textarea {
+  all: unset;
+  box-sizing: border-box;
+
+  width: 100%;
+  min-height: 120px;
+  padding: 14px;
+
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+
+  background-color: #ffffff;   /* ⬅ PURE WHITE */
+  color: #1a1a1a;              /* ⬅ VERY DARK TEXT */
+  caret-color: #1a1a1a;        /* ⬅ VISIBLE CURSOR */
+
+  border: 1px solid #cfc9f0;
+  border-radius: 10px;
+
+  resize: none;
+}
+
+
+
+textarea::placeholder {
+  color: #6b6885;   /* readable but softer */
+}
+
+
+button {
+  padding: 10px;
+  font-size: 0.9rem;
+  border-radius: 10px;
+  border: 1px solid #dcd8f0;
+  background: #efeaff;
+  color: #1f1f29;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e3ddff;
+}
+
+/* -------------------------------
+   6. LETTER CARDS
+-------------------------------- */
+.letter-card {
+  width: 100%;
+  background: #efeaff;
+  border: 1px solid #dcd8f0;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.letter-card strong {
+  color: #1f1f29;
+}
+
+/* -------------------------------
+   7. BOTTOM NAVIGATION
+-------------------------------- */
+.bottom-nav {
+  height: 56px;
+  background: #ffffff;
+  border-top: 1px solid #e3e1f0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.bottom-nav span {
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #3f3f55;
+}
+
+.bottom-nav span:hover {
+  background: #efeaff;
+}
+
+.nav-active {
+  background: #e6ddff;
+  color: #1f1f29;
+  font-weight: 500;
+}
+
+/* -------------------------------
+   8. BREATHE ANIMATION
+-------------------------------- */
+.breathing-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(circle at top, #ede4ff, #d8cfff);
+  animation: breathe 7s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.4);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+}
+
+/* -------------------------------
+   9. TRANSITIONS
+-------------------------------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* -------------------------------
+   10. DARK MODE (ACCESSIBLE)
+-------------------------------- */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: linear-gradient(180deg, #1c1a2b, #141221);
+    color: #f1f0fb;
+  }
+
+  .app {
+    background: #2a2640;
+  }
+
+  .screen h1 {
+    color: #f1f0fb;
+  }
+
+  .screen p {
+    color: #cfcde6;
+  }
+
+  .subtle-note {
+    color: #b0add0;
+  }
+
+  textarea {
+  background: #322d4f;
+  color: #000000;        /* ⬅ bright readable text */
+  caret-color: #f1f0fb;
+  border: 1px solid #4a4370;
+}
+
+textarea::placeholder {
+  color: 000000;
+}
+  .letter-card {
+    background: #3a345a;
+    border: 1px solid #4a4370;
+  }
+
+  .bottom-nav {
+    background: #2a2640;
+    border-top: 1px solid #3a345a;
+  }
+
+  .bottom-nav span {
+    color: #cfcde6;
+  }
+
+  .nav-active {
+    background: #4a4370;
+    color: #ffffff;
+  }
+}
