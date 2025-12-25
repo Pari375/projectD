@@ -2,7 +2,7 @@ import { useState } from "react";
 import Home from "./pages/Home";
 import LeaveItHere from "./pages/LeaveItHere";
 import Letters from "./pages/Letters";
-import BottomNav from "./components/Bottomnav";
+import BottomNav from "./components/BottomNav";
 import Breathe from "./pages/Breathe";
 import "./index.css";
 
